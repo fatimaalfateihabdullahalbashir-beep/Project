@@ -1,0 +1,7 @@
+streamlit
+numpy
+pandas
+neurokit2
+scipy
+plotly
+reportlab
